@@ -1,0 +1,11 @@
+# Hugo 构建产物与缓存（由 CI 或本地构建生成，不入库）
+/public/
+/resources/
+/.hugo_build.lock
+
+# Node（本仓库仅用 npm scripts，无依赖包，仅防误生成）
+/node_modules/
+
+# 系统杂项
+.DS_Store
+Thumbs.db

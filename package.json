@@ -1,0 +1,13 @@
+{
+  "name": "will-last-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hugo command shortcuts. No npm dependencies needed.",
+  "scripts": {
+    "fix-meta": "node scripts/add-frontmatter.mjs",
+    "server": "npm run fix-meta && hugo server",
+    "draft": "npm run fix-meta && hugo server -D",
+    "new": "hugo new content",
+    "build": "npm run fix-meta && hugo --gc --minify"
+  }
+}

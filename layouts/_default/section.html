@@ -1,0 +1,21 @@
+{{ define "main" -}}
+<article>
+  <div class="page-title">
+    <h1>{{ .Title }}</h1>
+  </div>
+  <div class="section-content">
+    {{ .Content -}}
+  </div>
+  {{ if .Paginator.Pages }}
+  <ul class="article-list">
+    {{ range .Paginator.Pages -}}
+    <li class="article-item">
+      <div class="article-date">{{ .Date.Format (.Site.Params.dateFormat | default "2006-01-02 15:04") }}</div>
+      <div class="article-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+    </li>
+    {{ end -}}
+  </ul>
+  {{ template "_internal/pagination.html" . -}}
+  {{ end }}
+</article>
+{{ end -}}
